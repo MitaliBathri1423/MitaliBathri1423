@@ -1,5 +1,8 @@
-## Hi there 👋
+# Heyy 👋, I'm Mitali!
 
+I'm an AI enthusiast and developer who loves exploring the endless possibilities of technology. I enjoy experimenting with Generative AI, building intelligent AI agents, working with LLMs, and turning random ideas into real-world solutions. I'm always curious about new tools, technologies, and everything happening in the AI space. I believe there's always something new to learn, something interesting to build, and probably another bug waiting to be fixed. 😭
+
+**Welcome to my little corner of the internet! Let's build something cool. 🚀**
 <!--
 **MitaliBathri1423/MitaliBathri1423** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
